@@ -20,13 +20,13 @@ export default function Home() {
   };
 
   return (
-    <div className="min-h-screen flex justify-center items-center bg-black">
+    <div className="min-h-screen flex justify-center items-center bg-black px-4">
       <div className="w-full max-w-md">
-        <div className="text-green-500 font-mono mb-6 text-center">
+        <div className="text-green-500 font-mono mb-6 text-center text-sm sm:text-base">
           Bienvenue sur les serveurs de AuChiotteNoel
         </div>
         <form onSubmit={handleSubmit} className="space-y-4">
-          <div className="border-2 border-green-500 p-4">
+          <div className="border-2 border-green-500 p-3 sm:p-4">
             <label
               htmlFor="password"
               className="text-green-500 font-mono block mb-2"
