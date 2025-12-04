@@ -11,7 +11,7 @@ export default function Home() {
               href="/server/charte"
               className="hover:text-green-300 underline"
             >
-              📜 Charte des méchants
+              Charte des méchants
             </Link>
           </div>
           <div>
@@ -19,7 +19,7 @@ export default function Home() {
               href="/server/logs"
               className="hover:text-green-300 underline"
             >
-              💬 Logs des discussions
+              Logs des discussions
             </Link>
           </div>
         </div>
